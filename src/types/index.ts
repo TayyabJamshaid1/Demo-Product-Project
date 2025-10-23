@@ -13,6 +13,10 @@ export interface Product {
 export interface ProductCardProps {
   product: Product;
 }
+export type RootStackParamList = {
+  Home: undefined;
+  ProductDetails: { product: any };
+};
 export interface ProductState {
   products: Product[];
   favorites: number[];
